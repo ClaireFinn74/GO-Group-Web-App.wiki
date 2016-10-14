@@ -1,5 +1,5 @@
 Welcome to the GO-Group-Web-App wiki!
 
-1. Started off by installing GO on all team member's machines.
-2. We installed Macaron using Visual Studio Code.
-3. 
+1. Started off by installing GO on all team member's machines. Set up GoPath to install Macaron package.
+2. We installed Macaron using Visual Studio Code. Set up the path to execute code using CMDER command line. We tried out a template for Macaron in Visual Studio Code called "main" using the GET method to return a string on the port 4000. Once the port was opened on Cmder using the command "go run main.go" we were able to go to the url http://localhost:4000/ and see our displayed string.
+3. Downloaded Redis 3.0, couldn't get that working for Windows. Found an earlier version (Redis 2.8.19) and then got the Client and the Server running correctly. Tried out the tutorial on http://try.redis.io/ and got an understanding of how to use the Redis Database.

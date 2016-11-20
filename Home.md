@@ -15,6 +15,8 @@ Once logged in you will find a textbox with a placeholder saying "your name here
 There are 3 main features of the app. A Joblist drop-down list, Hours-Worked drop-down list and an additional information textbox. When a value is chosen within the two drop-down lists a calculation will be done to see how much that worker should be paid for that week's work. The textbox will then allow the user to enter any information they want to send to their boss about that week's work. Once the submit button is clicked then the three values will be sent off to an email (The boss' is the intended target here).
 
 ## History of the development of the Application:
+
+## Starting up:
 1. Started off by installing GO on all team member's machines. Set up GoPath to install Macaron package.
 
 To set up the go path you go into your "Advanced System Settings" on your machine and choose "Environment Variables" like so:
@@ -36,10 +38,14 @@ Then you can set up your Go Root (directory where you installed golang):
 
 5. We had an issue with using Reddis and refactored the project idea to include sql instead.
 
+## Finally deciding on the layout of our HTML Page:
 6. We backtracked from using Macaron as we were having issues with getting the CSS to show up. We instead used Angular JS by placing 'ng-app' within the HTML tag to allow HTML to become the route element for AngularJS. All AngularJS applications must have a root element. Only one instance allowed, if there are more than one instances included then the first one will be used.
-![ngApp](http://angularjs.learnwebtutorials.com/graphics/adding-ng-app-directive-html-tag.jpg)
 
-To use a template from Bootstrap you include a link to it within the <head> tags in your HTML page:
+```
+<html ng-app>
+```
+
+To use a template from Bootstrap you include a link to it within the head tags in your HTML page:
 
 ```
 <head>
@@ -47,3 +53,49 @@ To use a template from Bootstrap you include a link to it within the <head> tags
 	<link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
 	<link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
 </head> ```
+
+After a few attempts on getting the layout right we decided to display a header and a welcome message first:
+
+``` <body>
+	<!-- Main jumbotron for a primary marketing message or call to action -->
+    <div class="jumbotron">
+      <!--Changed the top header here to include a name being entered and shown back to the user with a friendly hello-->
+      <div class="container">
+        <h2><input type="text" placeholder="Your Name here" ng-model="yes"></h2>
+		      <h3><p>Hello <span ng-bind="yes"></span></p></h3>
+        <p>This is a place where you can record all of your daily duties in one place, ready to show the boss. </p>
+      </div>
+    </div>
+```
+
+As you can see we use a placeholder which includes a hint for the user on what to write into the textbox. We use Angular here to bind to the page what the user writes into the textbox using ng-model and ng-bind.
+
+
+We then add a navbar, fixed to the top of the page. We include the title of the webapp (WorkTracker) using navbar-brand and then we use the navbar form controls to include a Username and Password textbox with a Login button. The Login button is of type "btn-success" to give it it's green colour.
+```
+<nav class="navbar navbar-inverse navbar-fixed-top">
+      <div class="container">
+        <div class="navbar-header">
+          <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+            <span class="sr-only">Toggle navigation</span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+          <a class="navbar-brand" href="#">Work Tracker</a>
+        </div>
+        <div id="navbar" class="navbar-collapse collapse">
+          <form class="navbar-form navbar-right">
+            <div class="form-group">
+              <input type="text" placeholder="Email" class="form-control">
+            </div>
+            <div class="form-group">
+              <input type="password" placeholder="Password" class="form-control">
+            </div>
+            <button type="submit" class="btn btn-success">Sign in</button>
+          </form>
+        </div><!--/.navbar-collapse -->
+      </div>
+    </nav>
+```
+

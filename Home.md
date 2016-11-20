@@ -6,6 +6,8 @@
 2. You'll need to type "github.com/gorilla/securecookie" into Cmder to before using the app
 3. You'll need to type "database/sql" need to type "github.com/go-sql-driver/mysql" into cmder to use
 
+![goGet](https://almahdali9.files.wordpress.com/2014/10/7.jpg?w=705)
+
 ## Using the App:
 Firstly, you'll need a registered account to sign into the app.
 Once logged in you will find a textbox with a placeholder saying "your name here" to show a string being written back to you as you write into the textbox.

@@ -17,8 +17,7 @@ There are 3 main features of the app. A Joblist drop-down list, Hours-Worked dro
 ## History of the development of the Application:
 1. Started off by installing GO on all team member's machines. Set up GoPath to install Macaron package.
 To set up the go path you go into your "Advanced System Settings" on your machine and choose "Environment Variables" like so:
-![EnvVars](https://kb.informatica.com/solution/23/PublishingImages/1_environment_variables.png)
-
+![EnvVars](https://i.stack.imgur.com/ZeExG.png)
 Next you choose where on your machine you want your GoPath to be set up:
 ![GoPathSetup](http://www.webseekerz.com/sites/default/files/Webseekerz-golang-gopath.png)
 

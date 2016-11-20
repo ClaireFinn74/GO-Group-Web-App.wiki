@@ -236,6 +236,8 @@ func setSession(userName string, response http.ResponseWriter) {
 ```
 
 5. Now we create a function called clearSession which we will call later to allow the user to logout of the webpage:
+
+```
 //Returns to indexPage and clears cookies
 func clearSession(response http.ResponseWriter) {
 	cookie := &http.Cookie{

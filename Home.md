@@ -21,9 +21,16 @@ To set up the go path you go into your "Advanced System Settings" on your machin
 
 Next you choose where on your machine you want your GoPath to be set up:
 ![GoPathSetup](http://www.webseekerz.com/sites/default/files/Webseekerz-golang-gopath.png)
+
+
 2. We installed Macaron using Visual Studio Code. Set up the path to execute code using CMDER command line. We tried out a template for Macaron in Visual Studio Code called "main" using the GET method to return a string on the port 4000. Once the port was opened on Cmder using the command "go run main.go" we were able to go to the url http://localhost:4000/ and see our displayed string.
+
+
 3. Downloaded Redis 3.0, couldn't get that working for Windows. Found an earlier version (Redis 2.8.19) and then got the Client and the Server running correctly. Tried out the tutorial on http://try.redis.io/ and got an understanding of how to use the Redis Database.
+
 4. After researching some GO examples we decided we were going to try out making a drop-down list for our tradespeople. In time, we will add an overall template but for now we'll be trying out different GO features.
+
 5. We had an issue with using Reddis and refactored the project idea to include sql instead.
+
 6. We backtracked from using Macaron as we were having issues with getting the CSS to show up. We instead used Angular JS by having 'ng-app' within the HTML tag to allow HTML to become the route element for AngularJS. All AngularJS applications must have a root element. Only one instance allowed, if there are more than one instances included then the first one will be used.
 ![ngApp](http://angularjs.learnwebtutorials.com/graphics/adding-ng-app-directive-html-tag.jpg)

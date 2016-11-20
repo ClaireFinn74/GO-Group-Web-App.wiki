@@ -53,11 +53,13 @@ Then you can set up your Go Root (directory where you installed golang):
 	<title>WorkTracker</title>
 	<link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
 	<link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-</head> ```
+</head> 
+```
 
 3. After a few attempts on getting the layout right we decided to display a header and a welcome message first:
 
-``` <body>
+``` 
+<body>
 	<!-- Main jumbotron for a primary marketing message or call to action -->
     <div class="jumbotron">
       <!--Changed the top header here to include a name being entered and shown back to the user with a friendly hello-->
@@ -73,6 +75,7 @@ Then you can set up your Go Root (directory where you installed golang):
 
 
 5. We then add a navbar, fixed to the top of the page. We include the title of the webapp (WorkTracker) using navbar-brand and then we use the navbar form controls to include a Username and Password textbox with a Login button. The Login button is of type "btn-success" to give it it's green colour.
+
 ```
 <nav class="navbar navbar-inverse navbar-fixed-top">
       <div class="container">

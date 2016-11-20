@@ -19,9 +19,12 @@ There are 3 main features of the app. A Joblist drop-down list, Hours-Worked dro
 To set up the go path you go into your "Advanced System Settings" on your machine and choose "Environment Variables" like so:
 ![EnvVars](https://i.stack.imgur.com/ZeExG.png)
 
-Next you choose where on your machine you want your GoPath to be set up:
+Next you choose where on your machine you want your GoPath (must be set to get, build and install packages outside the standard Go tree) to be set up:
 ![GoPathSetup](http://www.webseekerz.com/sites/default/files/Webseekerz-golang-gopath.png)
 
+Then you can set up your Go Root (directory where you installed golang): 
+
+![GoRoot](http://lh3.googleusercontent.com/-avU2Xmk_KjU/VinR1BhJ2jI/AAAAAAAAFYE/awMQ3ps_aPg/go-root-variable_thumb%25255B1%25255D.png?imgmax=800)
 
 2. We installed Macaron using Visual Studio Code. Set up the path to execute code using CMDER command line. We tried out a template for Macaron in Visual Studio Code called "main" using the GET method to return a string on the port 4000. Once the port was opened on Cmder using the command "go run main.go" we were able to go to the url http://localhost:4000/ and see our displayed string.
 
@@ -34,3 +37,4 @@ Next you choose where on your machine you want your GoPath to be set up:
 
 6. We backtracked from using Macaron as we were having issues with getting the CSS to show up. We instead used Angular JS by having 'ng-app' within the HTML tag to allow HTML to become the route element for AngularJS. All AngularJS applications must have a root element. Only one instance allowed, if there are more than one instances included then the first one will be used.
 ![ngApp](http://angularjs.learnwebtutorials.com/graphics/adding-ng-app-directive-html-tag.jpg)
+

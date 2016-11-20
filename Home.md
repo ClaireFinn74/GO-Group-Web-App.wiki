@@ -255,7 +255,7 @@ func clearSession(response http.ResponseWriter) {
 
 We set the MaxAge property (the length of time the cookie has before expiring) to -1 in order to allow the page not to be cached, forcing the user to have to log back in.
 
-6. In order to understand how we only allow logged in users to see the content the website has to offer I need to digress: We set the non-logged in path to be "\" above.
+6. In order to understand how we only allow logged in users to see the content the website has to offer I need to digress: We set the non-logged in path to be "/" above.
 Now we specify an "Internal" page so that only the logged in user has access, We make a httpRequest for the name and password of the user and redirect them to the internal page after checking their credentials:
 
 ```
@@ -272,7 +272,7 @@ func loginHandler(response http.ResponseWriter, request *http.Request) {
 }
 ```
 
-7. Now we use the clearSession function to handle the user logging out of the website and back to the "\" path so that the user will not have access to or see the Internal page functionality anymore:
+7. Now we use the clearSession function to handle the user logging out of the website and back to the "/" path so that the user will not have access to or see the Internal page functionality anymore:
 ```
 // logout handler logs the current user out
 
@@ -282,7 +282,7 @@ func logoutHandler(response http.ResponseWriter, request *http.Request) {
 }
 ```
 
-8. This is our Index page or as I said above the "\" path the non-logged-in user will see:
+8. This is our Index page or as I said above the "/" path the non-logged-in user will see:
 
 ```
 const indexPage = `

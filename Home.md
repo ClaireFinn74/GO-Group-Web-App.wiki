@@ -170,9 +170,11 @@ function sendFunction()
 
 Lastly, we thought it fitting to include a logo for our 'company' as a footer:
 
+```
 <footer>
         <p>&copy; 2016 WorkTracker, Inc.</p>
       </footer>
+```
 
 At the bottom of our html page we include a reference to the angularjs library to be able to use it within our website:
 

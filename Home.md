@@ -102,7 +102,8 @@ We then add a navbar, fixed to the top of the page. We include the title of the 
 
 We then include a dropdown list to display our different Tradesmen's jobs:
 
-```<div class="row">
+```
+<div class="row">
         <div class="col-md-4">
           <h2>Job Title</h2>
           <!-- Dropdown list with Tradesperson's job titles
@@ -144,4 +145,37 @@ And an "Hours Worked" dropdown list:
   <option value="40+">40+ Hours</option>
 
 </select>
+```
+
+We included our "Additional Information" textbox and added a function to send the form:
+
+```
+<div class="col-md-4">
+          <h2>Additonal Information</h2>
+          <!--Adapted from http://www.w3schools.com/tags/tag_input.asp-->
+          <form action="demo_form.asp">
+              <input type="text" name="AddInfo" value=""><br>
+              <!--<input type="submit" value="Submit"> -->
+              <button onclick="sendFunction()">Send Form</button>
+    
+<script>
+function sendFunction() 
+{
+    alert("Thank you for sending us your details!");   
+}
+</script>    
+    
+<button onclick="clearFunction()">Clear</button>   
+```
+
+Lastly, we thought it fitting to include a logo for our 'company' as a footer:
+
+<footer>
+        <p>&copy; 2016 WorkTracker, Inc.</p>
+      </footer>
+
+At the bottom of our html page we include a reference to the angularjs library to be able to use it within our website:
+
+```
+<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.2.3/angular.min.js"></script>
 ```

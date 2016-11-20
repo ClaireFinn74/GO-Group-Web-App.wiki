@@ -20,7 +20,7 @@ To set up the go path you go into your "Advanced System Settings" on your machin
 ![goPathEnvVariables](https://www.google.ie/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiV76CmgrjQAhWJBcAKHUTWDysQjRwIBw&url=http%3A%2F%2Fgolang.dotnetjalps.com%2F&bvm=bv.139250283,d.ZGg&psig=AFQjCNE9LrLO2S7uopr3oFtrrbyGK4RwfA&ust=1479754757951413)
 
 Next you choose where on your machine you want your GoPath to be set up:
-![GoPathSetup](https://www.google.ie/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjj-Lu2g7jQAhXJJcAKHQchA6cQjRwIBw&url=http%3A%2F%2Fwww.webseekerz.com%2Fblog%2Fhow-setup-golang-windows-7.html&bvm=bv.139250283,d.ZGg&psig=AFQjCNE9LrLO2S7uopr3oFtrrbyGK4RwfA&ust=1479754757951413)
+![GoPathSetup](http://www.webseekerz.com/sites/default/files/Webseekerz-golang-gopath.png)
 2. We installed Macaron using Visual Studio Code. Set up the path to execute code using CMDER command line. We tried out a template for Macaron in Visual Studio Code called "main" using the GET method to return a string on the port 4000. Once the port was opened on Cmder using the command "go run main.go" we were able to go to the url http://localhost:4000/ and see our displayed string.
 3. Downloaded Redis 3.0, couldn't get that working for Windows. Found an earlier version (Redis 2.8.19) and then got the Client and the Server running correctly. Tried out the tutorial on http://try.redis.io/ and got an understanding of how to use the Redis Database.
 4. After researching some GO examples we decided we were going to try out making a drop-down list for our tradespeople. In time, we will add an overall template but for now we'll be trying out different GO features.

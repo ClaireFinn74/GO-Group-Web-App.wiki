@@ -326,6 +326,8 @@ func indexPageHandler(response http.ResponseWriter, request *http.Request) {
 ```
 
 10. We then specify what the user will see within the internal page:
+
+```
 const internalPage = `
 <h1>Internal</h1>
 <hr>

@@ -20,6 +20,7 @@ There are 3 main features of the app. A Joblist drop-down list, Hours-Worked dro
 1. Started off by installing GO on all team member's machines. Set up GoPath to install Macaron package.
 
 To set up the go path you go into your "Advanced System Settings" on your machine and choose "Environment Variables" like so:
+
 ![EnvVars](https://i.stack.imgur.com/ZeExG.png)
 
 Next you choose where on your machine you want your GoPath (must be set to get, build and install packages outside the standard Go tree) to be set up:
@@ -99,3 +100,48 @@ We then add a navbar, fixed to the top of the page. We include the title of the 
     </nav>
 ```
 
+We then include a dropdown list to display our different Tradesmen's jobs:
+
+```<div class="row">
+        <div class="col-md-4">
+          <h2>Job Title</h2>
+          <!-- Dropdown list with Tradesperson's job titles
+  adapted from https://www.socketloop.com/tutorials/golang-populate-dropdown-with-html-template-example -->
+          <select>
+    <option value="Beautician">Beautician</option>
+    <option value="Builder">Builder</option>
+    <option value="Carpenter">Carpenter</option>
+    <option value="Cleaner">Cleaner</option>
+    <option value="Delivery">Delivery</option>
+    <option value="Electrician">Electrician</option>
+    <option value="Farmer">Farmer</option>
+    <option value="Gardener">Gardener</option>
+    <option value="Hair and Beauty">Hair and Beauty</option>
+    <option value="Hairdresser">Hairdresser</option>
+    <option value="Mechanic">Mechanic</option>
+    <option value="Painter">Painter</option>
+    <option value="Plumber">Plumber</option>
+    <option value="Technician">Technician</option>
+    <option value="Tiler">Tiler</option>
+    <option value="Transport">Transport</option>
+    <option value="Other">Other</option>
+ 
+  </select>
+          
+
+And an "Hours Worked" dropdown list:
+
+```
+<!-- Code adapted from http://www.w3schools.com/html/html_form_elements.asp -->
+        <div class="col-md-4">
+          <h2>Hours Worked This Week</h2>
+          <select name="HoursWorked">
+  <option value="Less than 10 hours">Less than 10 Hours</option>
+  <option value="10-15">10-15 Hours</option>
+  <option value="15-20">15-20 Hours</option>
+  <option value="25-30">25-30 Hours</option>
+  <option value="30-40">30-40 Hours</option>
+  <option value="40+">40+ Hours</option>
+
+</select>
+```

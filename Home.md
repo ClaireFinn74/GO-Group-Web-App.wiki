@@ -19,4 +19,4 @@ There are 3 main features of the app. A Joblist drop-down list, Hours-Worked dro
 4. After researching some GO examples we decided we were going to try out making a drop-down list for our tradespeople. In time, we will add an overall template but for now we'll be trying out different GO features.
 5. We had an issue with using Reddis and refactored the project idea to include sql instead.
 6. We backtracked from using Macaron as we were having issues with getting the CSS to show up. We instead used Angular JS by having 'ng-app' within the HTML tag to allow HTML to become the route element for AngularJS. All AngularJS applications must have a root element. Only one instance allowed, if there are more than one instances included then the first one will be used.
-![ngApp](https://www.google.ie/search?q=HTML+TAG+THAT+INCLUDES+NGAPP&biw=1366&bih=638&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiq-fPtgLjQAhXLDsAKHdADCKEQ_AUIBigB#imgrc=y4aLow0n4Ois6M%3A)
+![ngApp](http://angularjs.learnwebtutorials.com/graphics/adding-ng-app-directive-html-tag.jpg)

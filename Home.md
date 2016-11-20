@@ -181,3 +181,5 @@ At the bottom of our html page we include a reference to the angularjs library t
 ```
 <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.2.3/angular.min.js"></script>
 ```
+
+## The go code

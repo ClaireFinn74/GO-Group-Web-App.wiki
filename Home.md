@@ -37,7 +37,7 @@ Then you can set up your Go Root (directory where you installed golang):
 
 4. After researching some GO examples we decided we were going to try out making a drop-down list for our tradespeople. In time, we will add an overall template but for now we'll be trying out different GO features.
 
-5. We had an issue with using Reddis and refactored the project idea to include sql instead.
+5. We had an issue with using Reddis and refactored the project idea to include SQL instead using PHP and Azure.
 
 ## Finally deciding on the layout of our HTML Page called Test.Html:
 1. We backtracked from using Macaron as we were having issues with getting the CSS to show up. We instead used Angular JS by placing 'ng-app' within the HTML tag to allow HTML to become the route element for AngularJS. All AngularJS applications must have a root element. Only one instance allowed, if there are more than one instances included then the first one will be used.

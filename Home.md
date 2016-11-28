@@ -48,6 +48,9 @@ In the end we literally had to search for the .dll file itself and install the 6
 
 ![WampIcons](http://support.webcircuitindia.com/kb_images/wamp_12.png)
 
+6.While we may not have used Wamp in the end, we still found out interestng details on how to install it in different environments. For example, on my own Local Machine I couldn't actually get Wamp to activate as I had Skype. Now Skype works on the Port 80 and so does Wamp! I actually had to go into the settings of Skype and take it off the port 80 and then Wamp worked:
+
+![SkypePort80](http://2.bp.blogspot.com/_-ra2QPKUn5k/S38OOo262BI/AAAAAAAAAE4/5-HNYzWBhMk/s320/Untitled.png)
 
 ## Finally deciding on the layout of our HTML Page called Test.Html:
 1. We backtracked from using Macaron as we were having issues with getting the CSS to show up. We instead used Angular JS by placing 'ng-app' within the HTML tag to allow HTML to become the route element for AngularJS. All AngularJS applications must have a root element. Only one instance allowed, if there are more than one instances included then the first one will be used.

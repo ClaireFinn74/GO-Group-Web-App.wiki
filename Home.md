@@ -33,7 +33,7 @@ Then you can set up your Go Root (directory where you installed golang):
 
 ![GoRoot](http://lh3.googleusercontent.com/-avU2Xmk_KjU/VinR1BhJ2jI/AAAAAAAAFYE/awMQ3ps_aPg/go-root-variable_thumb%25255B1%25255D.png?imgmax=800)
 
-## Features we considered and Issues we had:
+## Features we considered, Issues we had and interesting things we found out as a result:
 1. We installed Macaron using Visual Studio Code. Set up the path to execute code using CMDER command line. We tried out a template for Macaron in Visual Studio Code called "main" using the GET method to return a string on the port 4000. Once the port was opened on Cmder using the command "go run main.go" we were able to go to the url http://localhost:4000/ and see our displayed string.
 2. Downloaded Redis 3.0, couldn't get that working for Windows. Found an earlier version (Redis 2.8.19) and then got the Client and the Server running correctly. Tried out the tutorial on http://try.redis.io/ and got an understanding of how to use the Redis Database.
 3. We had an issue with using Reddis and refactored the project idea to include SQL instead using PHP and Azure.

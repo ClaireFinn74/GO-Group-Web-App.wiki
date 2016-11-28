@@ -4,12 +4,13 @@
 
 1. You'll need to type "go get github.com/gorilla/mux" into Cmder to before using the app (without the quotations obviously)
 2. You'll need to type "github.com/gorilla/securecookie" into Cmder to before using the app
-3. You'll need to type "database/sql" need to type "github.com/go-sql-driver/mysql" into cmder to use
-
+3. You'll need to type "database/sql" need to type "database/sql" into cmder to use sql
+4. You'll need to type "github.com/go-sql-driver/mysql" into terminal (such as cmdr) to use myswl
+5. You'll need to type "golang.org/x/crypto/bcrypt" into cmder to use encrypt/decrypt of passwords
 ![goGet](https://almahdali9.files.wordpress.com/2014/10/7.jpg?w=705)
 
 ## Using the App:
-1. First you are greeted with 2 buttons: **Sign up ** and **Login**.
+1. First you are greeted with 2 buttons: **Sign up** and **Login**.
 2. Once you "Sign up" with your Username and Password these credentials will be inserted into a Database.
 3. You can then go ahead and enter these credentials into the Login section and be logged into the website.
 4. Once logged in you will find a textbox with a placeholder saying "your name here" which will write back as a string whatever you type into the textbox.

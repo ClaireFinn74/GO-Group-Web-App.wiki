@@ -43,9 +43,10 @@ Then you can set up your Go Root (directory where you installed golang):
 ![.dll error Wamp](https://i.stack.imgur.com/C1dkH.png)
 
 We were told we needed to download Microsoft Visual C++ redistributables but after downloading these we still got errors but our Wamp Icon turned Orange.
+
 In the end we literally had to search for the .dll file itself and install the 64 bit .dll file into the System32 folder within Program Files on the VM and a 32 bit .dll file had to be put into the Syswow64 folder. It eventually turned green.
 
-![Wamp icons](http://support.webcircuitindia.com/kb_images/wamp_12.png)
+![WampIcons](http://support.webcircuitindia.com/kb_images/wamp_12.png)
 
 
 ## Finally deciding on the layout of our HTML Page called Test.Html:

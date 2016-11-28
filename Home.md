@@ -9,8 +9,10 @@
 ![goGet](https://almahdali9.files.wordpress.com/2014/10/7.jpg?w=705)
 
 ## Using the App:
-Firstly, you'll need a registered account to sign into the app.
-Once logged in you will find a textbox with a placeholder saying "your name here" to show a string being written back to you as you write into the textbox.
+First you are greeted with 2 buttons: Sign up and Login.
+Once you "Sign up" with your Username and Password these credentials will be inserted into a Database.
+You can then go ahead and enter these credentials into the Login section and be logged into the website.
+Once logged in you will find a textbox with a placeholder saying "your name here" which will write back as a string whatever you type into the textbox.
 
 There are 3 main features of the app. A Joblist drop-down list, Hours-Worked drop-down list and an additional information textbox. When a value is chosen within the two drop-down lists a calculation will be done to see how much that worker should be paid for that week's work. The textbox will then allow the user to enter any information they want to send to their boss about that week's work. Once the submit button is clicked then the three values will be sent off to an email (The boss' is the intended target here).
 

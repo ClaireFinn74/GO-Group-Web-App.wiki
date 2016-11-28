@@ -275,9 +275,9 @@ user is already stored in the database.
 ```
 
 ## Signup.html:
-```
 This is the page that allows the user to Signup to the website.
 
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -318,8 +318,9 @@ This is the page that allows the user to Signup to the website.
 ```
 
 ## Login.html:
-<!-- This is the page that allows the user to login to the website -->
+This is the page that allows the user to login to the website.
 
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -360,6 +361,7 @@ This is the page that allows the user to Signup to the website.
 ```
 
 ## Main.go:
+This file contains all of the golang code and handles the connection between the client and server
 ```
 //https://dinosaurscode.xyz/go/2016/06/19/golang-mysql-authentication/
 

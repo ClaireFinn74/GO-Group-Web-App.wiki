@@ -1,12 +1,11 @@
 # Welcome to the GO-Group-Web-App wiki!
 
 ##Downloads before use of application:
-
-1. You'll need to type "go get github.com/gorilla/mux" into Cmder to before using the app (without the quotations obviously)
-2. You'll need to type "github.com/gorilla/securecookie" into Cmder to before using the app
-3. You'll need to type "database/sql" need to type "database/sql" into cmder to use sql
-4. You'll need to type "github.com/go-sql-driver/mysql" into terminal (such as cmdr) to use myswl
-5. You'll need to type "golang.org/x/crypto/bcrypt" into cmder to use encrypt/decrypt of passwords
+1. You'll need to type "github.com/gorilla/securecookie" into Cmder to before using the app
+2. You'll need to type "database/sql" need to type "database/sql" into cmder to use sql
+3. You'll need to type "github.com/go-sql-driver/mysql" into terminal (such as cmdr) to use myswl
+4. You'll need to type "golang.org/x/crypto/bcrypt" into cmder to use encrypt/decrypt of passwords
+5. You'll need to type "github.com/zenazn/goji/web" into Cmder to before using the app
 ![goGet](https://almahdali9.files.wordpress.com/2014/10/7.jpg?w=705)
 
 ## Using the App:

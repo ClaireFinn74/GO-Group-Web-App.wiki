@@ -27,6 +27,43 @@ In the end we literally had to search for the .dll file itself and install the 6
 
 ![WampIcons](http://support.webcircuitindia.com/kb_images/wamp_12.png)
 
-6.While we may not have used Wamp in the end, we still found out interestng details on how to install it in different environments. For example, on my own Local Machine I couldn't actually get Wamp to activate as I had Skype. Now Skype works on the Port 80 and so does Wamp! I actually had to go into the settings of Skype and take it off the port 80 and then Wamp worked:
+6.While we may not have used Wamp in the end, we still found out interesting details on how to install it in different environments. For example, on my own Local Machine I couldn't actually get Wamp to activate as I had Skype. Now Skype works on the Port 80 and so does Wamp! I actually had to go into the settings of Skype and take it off the port 80 and then Wamp worked:
 
 ![SkypePort80](http://2.bp.blogspot.com/_-ra2QPKUn5k/S38OOo262BI/AAAAAAAAAE4/5-HNYzWBhMk/s320/Untitled.png)
+
+
+# Method we finally decided upon:
+We also considered using a hand-typed SQL text file. We were going to put this file onto a virtual machine on Azure and access it from there. After some research, and discussion with a friend in industry, we found a more efficient and graphical way to store our information. We downloaded MySQL Workbench which asks for credentials from a server. 
+
+
+
+After typing in these credentials we created our tables within Workbench. Now our Main.go file inserts users into this database every time a user signs up to the WorkTracker website like so:
+
+```
+/Main function
+func main() {
+
+	//Open an sql connection, and handle errors,
+	// The database is mysql, then we have the username of the server on Azure (b71da173aea4cf)
+	// (05606ea1)
+	//TCP stands for Transmission Control Protocol which is a set of networking protocols that allows
+	// two or more computers to communicate
+	// (eu-cdbr-azure-west-a.cloudapp.net)
+	// Port Name on Azure (3306)
+	// The name of the database (godatabase)
+	db, err = sql.Open("mysql", "b71da173aea4cf:05606ea1@tcp(eu-cdbr-azure-west-a.cloudapp.net:3306)/godatabase")
+	//If there are errors connecting to the server
+	if err != nil {
+		//output a panic error
+		panic(err.Error())
+	}
+	//close the connection to the database
+	defer db.Close()
+
+	//Checking is the connection to the database still alive
+	err = db.Ping()
+	//otherwise painic
+	if err != nil {
+		panic(err.Error())
+	}
+```

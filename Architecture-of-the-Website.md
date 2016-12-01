@@ -33,21 +33,23 @@ This is the Back-end (What's going on behind the scenes):
 1. Now, the back-end functionality all goes on behind the scences so the **user** does not have to know about it at all, rather, the **admin** will deal with it. So we'll start at the bottom of the tree.
 2. At first we have a cylinder-shaped object that is called a '**data-store**'. This object represents our **Azure Server**. So, basically, we all set up a _database within Azure_ called **godatabase**. (you can see another cylinder-shaped object **within** our **data-store** representing this).
 3. To set up the database within Azure you log into the Azure Portal (If you don't have an account you can sign-up for one but it may be a payed service unless you can get an unlock code).
-4. Next, go to 'sql databases' on the side-bar. Enter in a name for your database, a 'Resource Group' (same name as your database) a pricing tier you want associated with it, and from here you can set up a server you want your database to be on by clicking into the 'Server' option.
-5. Fill in the information here that will be associated with your server like so:
-
-[![azurearch.png](https://s18.postimg.org/9mx9dr4ax/azurearch.png)](https://postimg.org/image/kmigpcupx/)
-
-6. Now press create and wait for your new server/database to deploy. You should see a message like this:
+4. Next, go to the plus sign on the sidebar and search for  'mysql database'. Enter in a name for your database, a 'Resource Group' (same name as your database) a pricing tier you want associated with it.
+5. Review the legal terms and purchase your database.
+6. Now press create and wait for your new database to deploy. You should see a message like this:
 
 [![deployazure.png](https://s13.postimg.org/ysppfh92f/deployazure.png)](https://postimg.org/image/me2xf5hk3/)
 
-7. When the deploying has completed go to your notifications tab and click on 'Deployment succeeded', this should bring you to the properties of your database/server:
+7. When the deploying has completed go to your notifications tab and click on 'Deployment succeeded', this should bring you to the properties of your database:
 
 [![deploysucceed.png](https://s15.postimg.org/u92e9443f/deploysucceed.png)](https://postimg.org/image/fd3v1ison/)
 
-8. Now click on your resource link to access the properties you will need to access the server hen you want to store information within your main.go file:
+8. Now click on your resource link to access the properties you will need to access the server when you want to store information within your main.go file:
 
-[![resourcelinkazure.png](https://s11.postimg.org/ll9m80iab/resourcelinkazure.png)](https://postimg.org/image/ugagij72n/)
+[![archmysql.png](https://s14.postimg.org/tezpa5vm9/archmysql.png)](https://postimg.org/image/6qaiale8d/)
+
+9. From here go to properties to see all of the information you will use in MySql Workbench in order to allow a user to be stored.
+
+
+# MySql WorkBench:
 
 

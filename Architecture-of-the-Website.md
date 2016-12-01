@@ -1,5 +1,5 @@
 This is the Front-end (What the user will see):
-![TEST](https://github.com/ClaireFinn74/GO-Group-Web-App/blob/master/Go_Web_App_Spec.pdf)
+[![ArchFrontEnd.png](https://s12.postimg.org/xjwmxrtrx/Arch_Front_End.png)](https://postimg.org/image/rvqc6vpfd/)
 
 
 
@@ -9,4 +9,4 @@ This is the Front-end (What the user will see):
 
 
 This is the Back-end (What's going on behind the scenes):
-
+[![Arch.png](https://s15.postimg.org/gziqj0otn/Arch.png)](https://postimg.org/image/o2qlymu93/)

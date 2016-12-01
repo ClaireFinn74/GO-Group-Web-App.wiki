@@ -10,19 +10,19 @@ This is the Front-end (What the user will see):
 [![ArchFrontEnd.png](https://s12.postimg.org/xjwmxrtrx/Arch_Front_End.png)](https://postimg.org/image/rvqc6vpfd/)
 
 ## Rundown on the Front-End:
-Okay, so we have a lot going on in our front end as you can see. We'll begin at the **users** end:
+Okay, so we have a lot going on in our front end as you can see. We'll begin at the **users** end.
 So at the bottom we have **two** users: _User (Has an Account)_ and _User (New to Site)_ who both see the **Index.html** page of the website on first look but these two Users will go on two **different paths** within our 'tree' structure and will only see certain .html pages on authorization.
 
 # _User (New to Site)_:
 1. This User hasn't been logged in the database so they will have to enter in their credentials within the provided textboxes to be recognized by the database.
-2. As you can see there is a **'login.html'** image beside the _non-signed-in user_. This is the page that contains the code that generates the **login** page that the user is now seeing.
+2. As you can see there is a **'signup.html'** image beside the _non-signed-in user_. This is the page that contains the code that generates the **login** page that the user is now seeing.
 3. If the user enters in their credentials then the page should then be submitted and will give the user **access** (see the **key** image, the user is basically 'unlocking' this functionality) to continue on and see the **Internal.html** page and it's functionality.
 4. When the user enters in their Username and Password then the database logs this information in a table (qwhich we wil look at below within the Back-end architecture)
 5. The **Internal.html** page 'unlocks' the **WorkTracker Website Logged-in site** and all of it's functionality to the user.
 6. You can also see an image that shows a code file called **'main.go'**. This file contains all of the functions that we implemented in order to allow the user to choose from dropdown lists, calculate their hourly pay, enter information into a textbox and send it to the boss.
 
 # _User (Has an Account)_:
-1. Now let's back-track down our tree-structure and look at the User that already has an account with our WorkTracker website. Their information has already been logged within the database so they are able to enter in their **Username** and **Password** associated with their account and access the **Internal.html** file right off the bat!
+1. Now let's back-track down our tree-structure and look at the User that already has an account with our WorkTracker website. This user can see the login.html page. Their information has already been logged within the database so they are able to enter in their **Username** and **Password** associated with their account and access the **Internal.html** file right off the bat!
 2. The user can use the dropdownlists/textbox on the website now too.
 
 #Back-End

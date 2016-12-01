@@ -17,15 +17,37 @@ Okay, so we have a lot going on in our front end as you can see. We'll begin at 
 1. This User hasn't been logged in the database so they will have to enter in their credentials within the provided textboxes to be recognized by the database.
 2. As you can see there is a **'login.html'** image beside the _non-signed-in user_. This is the page that contains the code that generates the **login** page that the user is now seeing.
 3. If the user enters in their credentials then the page should then be submitted and will give the user **access** (see the **key** image, the user is basically 'unlocking' this functionality) to continue on and see the **Internal.html** page and it's functionality.
-4. When the user enters in their Username and Password then the database logs this information in a table (qwhich we wil look at below within the Back-end architechture)
+4. When the user enters in their Username and Password then the database logs this information in a table (qwhich we wil look at below within the Back-end architecture)
 5. The **Internal.html** page 'unlocks' the **WorkTracker Website Logged-in site** and all of it's functionality to the user.
-6. You can also see an image that shows a code file called 'main.go'. This file contains all of the functions that we implemented in order to allow the user to choose from dropdown lists, calculate their hourly pay, enter information into a textbox and send it to the boss.
+6. You can also see an image that shows a code file called **'main.go'**. This file contains all of the functions that we implemented in order to allow the user to choose from dropdown lists, calculate their hourly pay, enter information into a textbox and send it to the boss.
 
 # _User (Has an Account)_:
-1. Now let's back-track down our tree-structure and look at the User that already has an account with our WorkTracker website. Their information has already been logged within the database so they are able to enter in their Username and Password associated with their account and access the Internal.html file right off the bat!
+1. Now let's back-track down our tree-structure and look at the User that already has an account with our WorkTracker website. Their information has already been logged within the database so they are able to enter in their **Username** and **Password** associated with their account and access the **Internal.html** file right off the bat!
 2. The user can use the dropdownlists/textbox on the website now too.
-
 
 #Back-End
 This is the Back-end (What's going on behind the scenes):
 [![Arch.png](https://s15.postimg.org/gziqj0otn/Arch.png)](https://postimg.org/image/o2qlymu93/)
+
+#Azure Server:
+1. Now, the back-end functionality all goes on behind the scences so the **user** does not have to know about it at all, rather, the **admin** will deal with it. So we'll start at the bottom of the tree.
+2. At first we have a cylinder-shaped object that is called a '**data-store**'. This object represents our **Azure Server**. So, basically, we all set up a _database within Azure_ called **godatabase**. (you can see another cylinder-shaped object **within** our **data-store** representing this).
+3. To set up the database within Azure you log into the Azure Portal (If you don't have an account you can sign-up for one but it may be a payed service unless you can get an unlock code).
+4. Next, go to 'sql databases' on the side-bar. Enter in a name for your database, a 'Resource Group' (same name as your database) a pricing tier you want associated with it, and from here you can set up a server you want your database to be on by clicking into the 'Server' option.
+5. Fill in the information here that will be associated with your server like so:
+
+[![azurearch.png](https://s18.postimg.org/9mx9dr4ax/azurearch.png)](https://postimg.org/image/kmigpcupx/)
+
+6. Now press create and wait for your new server/database to deploy. You should see a message like this:
+
+[![deployazure.png](https://s13.postimg.org/ysppfh92f/deployazure.png)](https://postimg.org/image/me2xf5hk3/)
+
+7. When the deploying has completed go to your notifications tab and click on 'Deployment succeeded', this should bring you to the properties of your database/server:
+
+[![deploysucceed.png](https://s15.postimg.org/u92e9443f/deploysucceed.png)](https://postimg.org/image/fd3v1ison/)
+
+8. Now click on your resource link to access the properties you will need to access the server hen you want to store information within your main.go file:
+
+[![resourcelinkazure.png](https://s11.postimg.org/ll9m80iab/resourcelinkazure.png)](https://postimg.org/image/ugagij72n/)
+
+

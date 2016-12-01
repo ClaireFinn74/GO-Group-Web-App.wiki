@@ -45,5 +45,22 @@ This is the Back-end (What's going on behind the scenes):
 
 # MySql WorkBench:
 If you want to look at MySql Workbench you can download it from here:
+
 [MySQL Workbench Download](http://www.mysql.com/products/workbench/)
 
+1. Now, as you can see in the archtecture diagram of our Back-end, MySql has a 'dependancy' arrow (which you'll know about from UML diagrams) and this arrow is pointing at Azure. This is because in order to use workbench you need to enter in the credentials of the server you just set up on azure like so:
+[![workbenchsetup.png](https://s16.postimg.org/8w8anebat/workbenchsetup.png)](https://postimg.org/image/t3lqfp8s1/)
+2. Enter in a name for your connection (any name). Now as you can see the connection is a standard TCP/IP connection to connect to our RDBMS. We're going to leave it as such.
+3. Your HostName will be Localhost (127.0.0.1) automatically but we are going to use the one in the properties of our Azure database we set up which is eu-cdbr-azure-west-a.cloudapp.net.
+4. The port name, 3306, will stay the same.
+5. The Username is 'root' automatically but we will change this to be the username of our Azure database: b71da173aea4cf.
+6. Test your connection and then you will be prompted for a password (Use the one on Azure)
+[![azureset.png](https://s15.postimg.org/b00vygxd7/azureset.png)](https://postimg.org/image/ewe7ugicn/)
+7. You should now have successfully made a conneection!
+[![consuc.png](https://s12.postimg.org/yhgr17cul/consuc.png)](https://postimg.org/image/ivzfh90w9/)
+8. Now press 'Okay' and click into your new connection:
+[![connects.png](https://s16.postimg.org/tqgbokls5/connects.png)](https://postimg.org/image/jgdwpbvwh/)
+9. You should now see the database you made on azure within the Database Schema:
+[![nav.png](https://s13.postimg.org/xtozptulj/nav.png)](https://postimg.org/image/7y596msrn/)
+10. We already have a table created called **Users** created. You can query this manually as an admin within MySQL Workbench but we use our code within the Main.go file to access the database and insert users into it when they click 'sign up'.
+[![encrypt.png](https://s16.postimg.org/ocz4vtqlx/encrypt.png)](https://postimg.org/image/ic1fyr3zl/)

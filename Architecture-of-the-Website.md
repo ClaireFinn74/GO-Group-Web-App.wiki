@@ -36,20 +36,14 @@ This is the Back-end (What's going on behind the scenes):
 4. Next, go to the plus sign on the sidebar and search for  'mysql database'. Enter in a name for your database, a 'Resource Group' (same name as your database) a pricing tier you want associated with it.
 5. Review the legal terms and purchase your database.
 6. Now press create and wait for your new database to deploy. You should see a message like this:
-
 [![deployazure.png](https://s13.postimg.org/ysppfh92f/deployazure.png)](https://postimg.org/image/me2xf5hk3/)
-
 7. When the deploying has completed go to your notifications tab and click on 'Deployment succeeded', this should bring you to the properties of your database:
-
 [![deploysucceed.png](https://s15.postimg.org/u92e9443f/deploysucceed.png)](https://postimg.org/image/fd3v1ison/)
-
 8. Now click on your resource link to access the properties you will need to access the server when you want to store information within your main.go file:
-
 [![archmysql.png](https://s14.postimg.org/tezpa5vm9/archmysql.png)](https://postimg.org/image/6qaiale8d/)
-
 9. From here go to properties to see all of the information you will use in MySql Workbench in order to allow a user to be stored.
 
-
 # MySql WorkBench:
-
+If you want to look at MySql Workbench you can download it from here:
+[MySQL Workbench Download](http://www.mysql.com/products/workbench/)
 

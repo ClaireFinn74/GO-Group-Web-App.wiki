@@ -1,7 +1,7 @@
 # Note:
 You can't include an image in this Wiki unles it has a URL so in order to escape that I uploaded my Architechture to a site called PostImage, which allows you to upload images and it displays the image URL in Markdown like so:
 
-![PostImage](https://postimg.org/image/rvqc6vpfd/2e42ef22/)
+[![PostImage.png](https://s11.postimg.org/3m6gcshs3/Post_Image.png)](https://postimg.org/image/xquwy5mv3/)
 
 Handy!
 

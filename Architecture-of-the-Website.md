@@ -11,7 +11,7 @@ This is the Front-end (What the user will see):
 
 ## Rundown on the Front-End:
 Okay, so we have a lot going on in our front end as you can see. We'll begin at the **users** end:
-1. So at the bottom we have **two** users: _User (Has an Account)_ and _User (New to Site)_ who both see the **Index.html** page of the website on first look but these two Users will go on two **different paths** within our 'tree' structure and will only see certain .html pages on authorization.
+So at the bottom we have **two** users: _User (Has an Account)_ and _User (New to Site)_ who both see the **Index.html** page of the website on first look but these two Users will go on two **different paths** within our 'tree' structure and will only see certain .html pages on authorization.
 
 # _User (New to Site)_:
 1. This User hasn't been logged in the database so they will have to enter in their credentials within the provided textboxes to be recognized by the database.
